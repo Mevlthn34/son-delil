@@ -86,7 +86,7 @@ async function case2(resume) {
       await chapter('VAKA 2 · 08:00', "KADIKÖY'DE MAT");
       await say(
         'nevzat',
-        "{ad}, Moda'daki satranç kulübünün başkanı Turgut Ersoy ölü bulundu. Oda içeriden kilitliymiş.",
+        '{ad}, Moda\'daki satranç kulübünün başkanı Turgut Ersoy ölü bulundu. Oda içeriden kilitliymiş. Kerem şimdiden "hayalet" diyor.',
         'serious'
       );
       await scene('club', { drone: 1 });
@@ -98,7 +98,7 @@ async function case2(resume) {
       );
       await say(
         'kerem',
-        "Temizlikçi sabah kapıyı çilingire açtırmış. Anahtar Turgut Bey'in cebindeymiş. Her köşeye bak.",
+        'Hayalet demedim, "ilginç" dedim. Kapıyı sabah çilingir açmış, anahtar Turgut Bey\'in cebindeymiş. Her köşeye bak.',
         'neutral',
         'l'
       );
@@ -108,7 +108,7 @@ async function case2(resume) {
       addTimeline('k_watch');
       await say(
         'kerem',
-        'Saat 23:20\'de durmuş, 23:05\'te başlamış bir oyun var. Kapı da kendiliğinden kilitleniyor. Yani "kilitli oda" bir yanılsama.',
+        'Kırık bir saat, yarım kalmış bir oyun, rafta eksik bir şey... ve içeriden kilitli bir kapı. Bir yerde yanılıyoruz {ad}.',
         'serious',
         'l'
       );
@@ -124,13 +124,18 @@ async function case2(resume) {
       hud();
       await say(
         'kerem',
-        "Bronz... Raftan eksilen kupa olabilir. Önce yeğeni Ozan'la konuşalım. Masada onun notu vardı.",
+        "Bronz bir cisim... Odada bronz ne vardı, hatırlıyor musun {ad}? Önce yeğeni Ozan'la konuşalım, masada onun notu vardı.",
         'neutral',
         'l'
       );
       await scene('interro', { drone: 1 });
       await chapter('SORGU · 10:30', 'OZAN ERSOY');
-      await say('ozan', 'Dayım öldü ve siz beni mi sorguluyorsunuz?', 'surprised', 'l');
+      await say(
+        'ozan',
+        'Dayım öldü, siz de ilk iş mirasçıyı çağırdınız. Çok yaratıcı.',
+        'surprised',
+        'l'
+      );
       hidePor();
       await interrogate('ozan', [
         {
@@ -174,7 +179,7 @@ async function case2(resume) {
       hud();
       await say(
         'nermin',
-        'Otuz yıldır o kulübü temizlerim. Turgut Bey iyi bir adamdı.',
+        'Evladım, bir çay koyayım mı? ...Ah, doğru, burası sorgu odası. Otuz yıldır o kulübü temizlerim, Turgut Bey iyi adamdı.',
         'serious',
         'l'
       );
@@ -234,7 +239,7 @@ async function case2(resume) {
       hud();
       await say(
         'kerem',
-        'H.S.: Hakan Sezer, kulübün saymanı. Kulüpteki dolabı için arama izni aldım.',
+        'H.S.... Kulüpte bu baş harflere sahip biri vardı, değil mi {ad}? Sayman Hakan Sezer. Dolabı için arama izni aldım.',
         'serious',
         'l'
       );
@@ -242,7 +247,7 @@ async function case2(resume) {
       hud();
       await say(
         'kerem',
-        "Raftan eksilen kupa, onun dolabında, havluya sarılı. Hakan Sezer'i sorguya alıyoruz.",
+        "Dolabında havluya sarılı bir kupa. Hakan Sezer'i sorguya alıyoruz.",
         'serious',
         'l'
       );
@@ -250,7 +255,12 @@ async function case2(resume) {
     async () => {
       await scene('interro', { drone: 1 });
       await chapter('SORGU · 16:00', 'HAKAN SEZER');
-      await say('hakan', "Turgut'u otuz yıldır tanırım. Çok üzgünüm, gerçekten.", 'smile', 'l');
+      await say(
+        'hakan',
+        'Otuz yıllık saymanım ben. Rakamlardan anlarım, sizin sorularınızdan değil. Ama buyurun.',
+        'smile',
+        'l'
+      );
       hidePor();
       await interrogate('hakan', [
         {
@@ -273,6 +283,13 @@ async function case2(resume) {
           me: "O kapı kendiliğinden kilitleniyor. Turgut Bey'in kilitlemesine gerek yoktu. Kapıyı çeken kimse, içerisi kilitli kalır.",
           r: ['Bunu... ben nereden bileyim!'],
           note: "Kapıyı Turgut'un kilitlediğini iddia etti, ama kilit yaylı.",
+        },
+        {
+          s: 'O kupayı yıllardır elime almadım. Rafta durur o.',
+          ev: ['kupa'],
+          me: 'Raftan eksilen kupa senin dolabından, havluya sarılı çıktı.',
+          r: ['Dolabımın anahtarı yarım kulüpte var! Biri oraya koymuş olmalı!'],
+          note: 'Kupanın dolabından çıkmasını başkasına yıktı.',
         },
       ]);
       await say('kerem', 'Yeterli {ad}. Şimdi katili suçla ve kanıtla.', 'serious', 'r');
@@ -299,6 +316,7 @@ async function case2(resume) {
         'Hakan Sezer tutuklandı. Kilitli oda bile seni yanıltamadı {ad}. Tebrikler.',
         'smile'
       );
+      await say('kerem', 'Hayalet değilmiş yani. Peki, kabul.', 'smile', 'l');
     },
   ];
   return runPhases(2, phases, p);

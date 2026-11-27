@@ -8,7 +8,7 @@ const FERRY_SPOTS = [
 ];
 const FERRY_DECOYS = [
   { x: 81, y: 55, t: 'Can simidi. Yerinde, hiç kullanılmamış.' },
-  { x: 16, y: 49, t: 'Bir martı. Vapurun en sakin yolcusu.' },
+  { x: 16, y: 49, t: "Bir martı. Kerem'in simidine göz dikmiş." },
   { x: 42, y: 68, t: 'Yarım kalmış bir çay. Soğumuş.' },
   { x: 89, y: 72, t: 'Can yeleği dolabı. Kilitli, eksik yok.' },
 ];
@@ -95,10 +95,15 @@ async function case3(resume) {
       await chapter('KADIKÖY İSKELESİ · 07:30', 'ARKA GÜVERTE');
       await say(
         'selin',
-        'Deniz Aral, 31, mimar. Ölüm sebebi boğulma gibi görünüyor ama kollarında izler var. Kesin sonucu raporda yazarım.',
+        'Deniz Aral, 31, mimar. Boğulma gibi görünüyor ama kollarında izler var. Kesin sonucu raporda yazarım. Bir de karaya çıkalım, vapurda midem bulanıyor.',
         'serious'
       );
-      await say('kerem', 'En son arka güvertede görülmüş. Her şeye bak {ad}.', 'neutral', 'l');
+      await say(
+        'kerem',
+        'En son arka güvertede görülmüş. Her şeye bak {ad}. O martı da simidime bakıyor, haberin olsun.',
+        'neutral',
+        'l'
+      );
       await investigate(FERRY_SPOTS, 'ARKA GÜVERTE', FERRY_DECOYS, { x: 86, y: 28, k: 'elizi' });
       addTimeline('v_found');
       addTimeline('v_board');
@@ -129,7 +134,7 @@ async function case3(resume) {
       addTimeline('v_cam');
       await say(
         'kerem',
-        "23:52'de Deniz'le tartışan adam: eski sevgilisi Kaan Ateş. Getirtiyorum.",
+        "23:52'de Deniz'le tartışan biri var. Eski sevgilisi Kaan Ateş'miş. Getirtiyorum.",
         'serious',
         'l'
       );
@@ -149,6 +154,7 @@ async function case3(resume) {
         'serious',
         'l'
       );
+      await say('kerem', 'Herkes ilk başta "sadece bu" der. Dinleyelim bakalım.', 'neutral', 'r');
       hidePor();
       await interrogate('kaan', [
         {
@@ -171,6 +177,7 @@ async function case3(resume) {
           ],
           note: 'Arka güverteye çıkan gri paltolu, şemsiyeli bir adam görmüş.',
         },
+        { s: 'Tartışmadan sonra bir daha arka güverteye çıkmadım.', ev: null },
         { s: 'Deniz son zamanlarda çok yorgundu. İşinde bir sorun vardı galiba.', ev: null },
       ]);
       addTimeline('v_tea');
@@ -189,7 +196,7 @@ async function case3(resume) {
       hud();
       await say(
         'gizem',
-        'Deniz Hanım benim hocam gibiydi. Ne sorarsanız cevap veririm.',
+        'Deniz Hanım benim hocam gibiydi. Ne sorarsanız cevap veririm. Pardon, heyecanlanınca çok konuşurum. Şu an da konuşuyorum, değil mi?',
         'serious',
         'l'
       );
@@ -225,7 +232,7 @@ async function case3(resume) {
       await chapter('KADIKÖY İSKELESİ · 15:00', 'KAYIP EŞYA');
       await say(
         'kerem',
-        'Vapurun kayıp eşya dolabını açtırdım. Bak, kuru bir şemsiye. Dün gece yağmur yağmadı.',
+        "Vapurun kayıp eşya dolabını açtırdım. İçinde bir şemsiye var. Kaan'ın ne dediğini hatırlıyor musun {ad}?",
         'neutral',
         'l'
       );
@@ -235,14 +242,14 @@ async function case3(resume) {
       await gain('turnike');
       hud();
       addTimeline('v_exit');
-      await say('kerem', "O vapurdaymış. Emre Kaya'yı sorguya alıyoruz.", 'serious', 'l');
+      await say('kerem', "Hm. Emre Kaya'yı sorguya alıyoruz.", 'serious', 'l');
     },
     async () => {
       await scene('interro', { drone: 1 });
       await chapter('SORGU · 17:00', 'EMRE KAYA');
       await say(
         'emre',
-        'Deniz benim ortağımdı. On yıl birlikte çalıştık. Ne bekliyorsunuz benden?',
+        'Deniz benim ortağımdı, on yıl birlikte çalıştık. Avukatım beş dakikaya burada, kısa tutalım.',
         'serious',
         'l'
       );
@@ -269,6 +276,13 @@ async function case3(resume) {
           r: ['Bu... bu bir şey kanıtlamaz!'],
           note: 'Arka güverteye çıkmadığını iddia etti, şemsiyesi oradan çıktı.',
         },
+        {
+          s: "Deniz'in o vapurda olduğunu bilmiyordum bile. Tesadüf.",
+          ev: ['arama'],
+          me: "23:30'da Gizem'i arayıp Deniz'in nerede olduğunu sormuşsun. O vapura onun için bindin.",
+          r: ['...Konuşmak istedim, o kadar!'],
+          note: "Deniz'in son vapurda olduğunu Gizem'den öğrenip bindi.",
+        },
       ]);
       await say('kerem', 'Yeterli {ad}. Şimdi katili suçla ve kanıtla.', 'serious', 'r');
       hidePor();
@@ -294,6 +308,7 @@ async function case3(resume) {
         "Emre Kaya tutuklandı. Ataşehir'deki şantiye de mühürlendi. İyi iş {ad}, bir binayı da kurtardın.",
         'smile'
       );
+      await say('kerem', 'Martı da simidimi kurtarmadı ama neyse.', 'smile', 'l');
     },
   ];
   return runPhases(3, phases, p);

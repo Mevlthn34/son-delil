@@ -109,9 +109,10 @@ async function case1(resume) {
       await chapter('VAKA 1 · 01:50', "GALATA'DA ÖLÜM");
       await say(
         'nevzat',
-        "{ad}, Galata'da bir kadın ölü bulundu. Son saatlerini çıkar, delilsiz kimseyi suçlama.",
+        "{ad}, gece ikiye geliyor ve Galata'da bir kadın ölü bulundu. Son saatlerini çıkar.",
         'serious'
       );
+      await say('nevzat', 'Bir de kuralı unutma: delilsiz suçlama yok.', 'neutral');
       await fade(1);
       hidePor();
       $('dlg').classList.remove('on');
@@ -128,18 +129,19 @@ async function case1(resume) {
       );
       await say(
         'kerem',
-        'Etrafı dikkatlice tara, {ad}. Her şeye dokunup incele. Takılırsan büyüteci kullan.',
+        'Etrafı dikkatlice tara {ad}. Takılırsan büyüteç var. Ben de... kahve bulamadım, onu da yazalım bir kenara.',
         'neutral',
         'l'
       );
       await investigate(SCENE1, 'OLAY YERİ', DEC1, { x: 30, y: 89, k: 'anahtar' });
       addTimeline('find');
+      await say('kerem', 'Güzel. Telefonu açarsak son saatlerini öğreniriz.', 'neutral', 'l');
       await say(
-        'kerem',
-        'Güzel. Termos laboratuvara gidiyor. Telefonu açarsak son saatlerini öğreniriz.',
-        'neutral',
-        'l'
+        'selin',
+        'Termosu laboratuvara götürüyorum. Kerem, içinden bir yudum almayı aklından bile geçirme.',
+        'smile'
       );
+      await say('kerem', 'Bir kere oldu o...', 'neutral', 'l');
     },
     async () => {
       // timeline + Can
@@ -162,7 +164,7 @@ async function case1(resume) {
       addTimeline('call');
       await say(
         'kerem',
-        "Açıldı! Doğum yılıymış. Son gelen arama gece 01:12'de, Can Erdem'den.",
+        "Açıldı! Doğum yılı. Herkes böyle yapıyor, benim şifrem de... neyse. Son arama 01:12'de, Can Erdem'den.",
         'smile',
         'l'
       );
@@ -264,7 +266,7 @@ async function case1(resume) {
       note('burak', "Kahve Durağı'nın sahibi. Leyla onu araştırıyordu.");
       await say(
         'kerem',
-        'Burak Tunç. Leyla termosunu onun kafesinde doldurtmuş. Kafeye gidiyoruz.',
+        'Burak Tunç... Leyla gece termosunu nerede doldurtmuştu, hatırlıyor musun {ad}? Kafeye gidiyoruz.',
         'serious',
         'r'
       );
@@ -273,11 +275,16 @@ async function case1(resume) {
       // cafe
       await scene('cafe', { drone: 1 });
       await chapter('KAHVE DURAĞI · 11:20', 'KAFE İNCELEMESİ');
-      await say('kerem', 'Arama iznimiz var. Tezgâh, kasa, bahçe. Her yere bak.', 'neutral', 'l');
+      await say(
+        'kerem',
+        'Arama iznimiz var. Sen her yeri tara, ben de espresso makinesini... delil olarak inceleyeceğim.',
+        'smile',
+        'l'
+      );
       await investigate(CAFE_SPOTS, 'KAFE', CAFE_DECOYS);
       await say(
         'kerem',
-        "Bahçede yüksük otu, tezgâhta bir borç defteri, kasada da termos kaydı. Burak Tunç'u sorguya alıyoruz.",
+        'Elimizde bir saksı çiçek, bir defter, bir kasa kaydı var. Hangisi neyi kanıtlıyor, sorguda sen bulacaksın.',
         'serious',
         'l'
       );
@@ -286,7 +293,12 @@ async function case1(resume) {
       // Burak + accusation
       await scene('interro', { drone: 1 });
       await chapter('SORGU · 13:00', 'BURAK TUNÇ');
-      await say('burak', 'Ben dürüst bir esnafım. Neden buradayım anlamadım.', 'smile', 'l');
+      await say(
+        'burak',
+        'Ben dürüst bir esnafım. Size çay ısmarlayayım mı? ...Peki, ısmarlamayayım.',
+        'smile',
+        'l'
+      );
       hidePor();
       await interrogate('burak', [
         {
@@ -309,6 +321,13 @@ async function case1(resume) {
           me: "Bahçendeki çiçekler yüksük otu. Leyla'nın çayındaki zehir de tam olarak bu.",
           r: ['Bunlar... bunlar sadece çiçek!'],
           note: 'Bahçesindeki yüksük otlarının zehirli olduğunu inkâr etti.',
+        },
+        {
+          s: 'Leyla Demir diye birinin beni araştırdığından haberim bile yoktu.',
+          ev: ['defter'],
+          me: 'Borç defterinin son sayfasında "L.D. — soru soruyor. Halledilecek." yazıyor. L.D.: Leyla Demir.',
+          r: ['Her gün gelip soru soruyordu! Ama bu bir şey kanıtlamaz!'],
+          note: "Leyla'nın kendisini araştırdığını biliyormuş.",
         },
       ]);
       await say(
@@ -335,6 +354,7 @@ async function case1(resume) {
         'Burak Tunç tutuklandı. İyi iş çıkardın {ad}, delillerle adım adım.',
         'smile'
       );
+      await say('kerem', 'Ben bir süre kafelerden kahve almam herhalde.', 'neutral', 'l');
     },
   ];
   return runPhases(1, phases, p);

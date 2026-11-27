@@ -1,5 +1,11 @@
 # Değişiklik Günlüğü
 
+## 0.6.0
+- Kerem artık cevabı söylemiyor, oyuncuyu düşündüren sorular soruyor.
+- Ekip esprileri: Kerem'in kahve ve simit dertleri, Selin'in iğnelemeleri, Nevzat'ın "delilsiz suçlama yok" kuralı.
+- Şüphelilere kişilik: iğneleyici Ozan, annecan Nermin Hanım, kibirli Hakan, telaşlı Gizem, soğukkanlı Emre.
+- Sorgulara yeni ifadeler: Burak (borç defteri), Hakan (kupa), Emre (arama kaydı), Kaan (doğru söylediği bir ifade).
+
 ## 0.5.0
 - Vaka 3: Son Vapur. Vapur sahnesi, üç yeni karakter, on iki delil.
 - Yeni mekanik: kamera kayıtlarını vapurun rotasına göre sıralama.
