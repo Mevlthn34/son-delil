@@ -2,7 +2,7 @@
 
 let tapR = null;
 stage.addEventListener('click', e => {
-  if (e.target.closest('button,input,#idc .card,#file,#pad,#modal,#shop,#menu')) return;
+  if (e.target.closest('button,input,#idc .card,#file,#pad,#modal,#shop,#menu,#seq')) return;
   audio();
   if (tapR) {
     const r = tapR;

@@ -7,11 +7,28 @@ const CASE_META = {
     a: 'Burak Tunç tutuklandı',
     d: "Kahve Durağı'nın sahibi. Leyla Demir'i, yasa dışı borç defterini ortaya çıkarmasın diye zehirledi.",
   },
+  3: {
+    t: 'SON VAPUR',
+    k: 'emre',
+    a: 'Emre Kaya tutuklandı',
+    d: "Deniz Aral'ın iş ortağı. Depreme dayanıksız betonu belediyeye bildirecek olan ortağını vapurdan itti.",
+  },
   2: {
     t: "KADIKÖY'DE MAT",
     k: 'hakan',
     a: 'Hakan Sezer tutuklandı',
     d: "Kulübün saymanı. Zimmetine geçirdiği parayı açıklayacak olan Turgut Ersoy'u bronz bir kupayla öldürdü.",
+  },
+};
+const TEASERS = {
+  4: {
+    title: "BALAT'TA SAHTE İMZA",
+    name: "Balat'ta Sahte İmza",
+    lines: [
+      'Balat. Yağmurlu bir pazartesi.',
+      'Bir antika dükkânı, yüz yıllık bir belge.',
+      'Ve belgedeki imza... sahte.',
+    ],
   },
 };
 async function caseEnd(cid = 1) {
@@ -67,30 +84,24 @@ async function caseEnd(cid = 1) {
   });
   e.classList.remove('on');
   if (pick === 'menu') return;
-  if (cid === 1) return 'next';
-  // teaser for the next case
+  if (CASE_RUNNERS[cid + 1]) return 'next';
+  const next = TEASERS[cid + 1];
+  if (!next) return;
   await fade(1);
   setBg('black');
   ramp(rainG, 0, 1);
   ramp(droneG, 0.06, 1);
   await fade(0);
-  await center(
-    [
-      'Gece yarısı. Boğaz.',
-      "Karaköy'den kalkan son vapur.",
-      'Kalkarken 41 yolcu vardı. Varınca 40.',
-    ],
-    1100
-  );
+  await center(next.lines, 1100);
   $('cen').innerHTML =
-    `<div class="tcard chap teaser"><div class="t0">SIRADAKİ VAKA</div><div class="t1">SON VAPUR</div></div>`;
+    `<div class="tcard chap teaser"><div class="t0">SIRADAKİ VAKA</div><div class="t1">${next.title}</div></div>`;
   sting();
   await wait(state.fast ? 400 : 2600);
   $('cen').innerHTML = '';
   await modal(
     ICONS.lock,
     'Çok yakında',
-    'Son Vapur yakında açılacak. Ana sayfadan vaka dosyalarını takip edebilirsin.',
+    `${next.name} yakında açılacak. Ana sayfadan vaka dosyalarını takip edebilirsin.`,
     [{ t: 'ANA SAYFAYA DÖN', main: 1 }]
   );
 }

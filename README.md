@@ -9,7 +9,7 @@
 |---|------|-------|
 | 1 | Galata'da Ölüm | Hazır |
 | 2 | Kadıköy'de Mat | Hazır |
-| 3 | Son Vapur | Yapılacak |
+| 3 | Son Vapur | Hazır |
 | 4 | Balat'ta Sahte İmza | Yapılacak |
 | 5 | Büyükada'da Son Akşam | Yapılacak |
 

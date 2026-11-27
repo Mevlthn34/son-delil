@@ -14,35 +14,31 @@ function toast(t) {
   clearTimeout(toast.t);
   toast.t = setTimeout(() => p.classList.remove('on'), 1600);
 }
+function victimSheet() {
+  const v = VICTIMS[state.cid || 1];
+  const rows = v
+    .rows()
+    .map(([k, val]) => `<dt>${k}</dt><dd>${val}</dd>`)
+    .join('');
+  const facts = v
+    .facts()
+    .filter(Boolean)
+    .map(x => `<li>${x}</li>`)
+    .join('');
+  return `<div class="vic"><div class="ph">${person(v.look)}</div><dl>${rows}</dl></div>
+    <div class="sus2"><div><b>Bilinenler</b><ul>${facts}</ul></div></div>`;
+}
 function openFile(tab = 'kurban') {
   const f = $('file');
-  const key = k => (/^\d/.test(TIMELINE[k][0]) ? '1' + TIMELINE[k][0] : '0'),
+  const key = k => {
+      const m = /^(\d\d):(\d\d)/.exec(TIMELINE[k][0]);
+      if (!m) return '0';
+      const h = +m[1] < 12 ? +m[1] + 24 : +m[1];
+      return '1' + String(h).padStart(2, '0') + m[2];
+    },
     sortT = a => a.slice().sort((x, y) => key(x).localeCompare(key(y)));
   const body = {
-    kurban:
-      state.cid === 2
-        ? `<div class="vic"><div class="ph">${person({ skin: '#e2b896', hair: '#d8d4cc', style: 'short', coat: '#4a3a2e', shirt: '#e8e4da', age: 1, glasses: 1, must: '#cfcac2' })}</div><dl><dt>AD SOYAD</dt><dd>Turgut Ersoy</dd><dt>YAŞ</dt><dd>67</dd><dt>MESLEK</dt><dd>Emekli satranç ustası, kulüp başkanı</dd><dt>ÖLÜM SEBEBİ</dt><dd>${state.ev.includes('otopsi') ? 'Başa darbe (bronz bir cisim)' : 'Başa darbe, otopsi bekleniyor'}</dd></dl></div>
-     <div class="sus2"><div><b>Bilinenler</b><ul>${[
-       "Moda Satranç Kulübü'nün başkanı.",
-       "Kulübü babası Rıza Ersoy 1968'de kurmuş.",
-       'Tek akrabası: yeğeni Ozan Ersoy.',
-       state.ev.includes('dokum')
-         ? "Kulüp hesabındaki 240.000 TL'lik açığı genel kurulda açıklayacaktı."
-         : '',
-     ]
-       .filter(Boolean)
-       .map(x => `<li>${x}</li>`)
-       .join('')}</ul></div></div>`
-        : `<div class="vic"><div class="ph">${person({ skin: '#efc7a8', hair: '#2a1d16', style: 'long', coat: '#3a4458', shirt: '#e8e4da' })}</div><dl><dt>AD SOYAD</dt><dd>Leyla Demir</dd><dt>YAŞ · DOĞUM</dt><dd>34 · 14 Mart 1992</dd><dt>MESLEK</dt><dd>Araştırmacı gazeteci</dd><dt>ÖLÜM SEBEBİ</dt><dd>${state.ev.includes('lab') ? 'Zehirlenme (yüksük otu)' : 'Belirsiz, laboratuvar bekleniyor'}</dd></dl></div>
-     <div class="sus2"><div><b>Bilinenler</b><ul>${[
-       "Galata'da yalnız yaşıyordu.",
-       'Eski nişanlısı: Can Erdem.',
-       state.met.includes('selma') ? 'Editörü: Selma Arıkan.' : '',
-       state.tl.includes('selma') ? 'Kahve Durağı hakkında bir dosya hazırlıyordu.' : '',
-     ]
-       .filter(Boolean)
-       .map(x => `<li>${x}</li>`)
-       .join('')}</ul></div></div>`,
+    kurban: victimSheet(),
     delil: state.ev.length
       ? `<div class="fg">${state.ev.map(k => evidenceCard(k).replace('<button', '<div').replace('</button>', '</div>')).join('')}</div>`
       : '<div class="empty">Henüz delil yok.</div>',

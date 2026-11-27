@@ -51,3 +51,33 @@ async function runPhases(cid, phases, p) {
   }
   return await caseEnd(cid);
 }
+
+// Vakayı sıfırlar; kayıttan devam ediliyorsa kaldığı bölümü döndürür.
+function beginCase(cid, resume) {
+  Object.assign(state, {
+    cid,
+    ev: [],
+    tl: [],
+    notes: {},
+    met: [],
+    hearts: maxHearts(),
+    inCase: true,
+    bonus: false,
+  });
+  const ck = resume ? loadCheckpoint() : null;
+  if (!ck || ck.cid !== cid) {
+    clearCheckpoint();
+    hud();
+    return 0;
+  }
+  Object.assign(state, {
+    ev: ck.ev || [],
+    tl: ck.tl || [],
+    notes: ck.notes || {},
+    met: ck.met || [],
+    hearts: Math.min(maxHearts(), ck.hearts || maxHearts()),
+    bonus: !!ck.bonus,
+  });
+  hud();
+  return ck.p;
+}

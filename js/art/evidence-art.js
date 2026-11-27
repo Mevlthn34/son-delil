@@ -522,4 +522,162 @@ const EVIDENCE_ART = {
 <ellipse cx="52" cy="58" rx="2" ry="3" fill="none" stroke="#d9c8ff" stroke-width=".6"/>
 </g>
 </svg>`,
+  canta: `<svg viewBox="0 0 100 100">
+<defs><linearGradient id="t1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4a5a"/><stop offset="1" stop-color="#1e2a36"/></linearGradient></defs>
+<ellipse cx="50" cy="90" rx="38" ry="4" fill="#000" opacity=".35"/>
+<path d="M32 30 Q32 14 50 14 Q68 14 68 30" stroke="#1e2a36" stroke-width="4" fill="none"/>
+<rect x="14" y="28" width="72" height="60" rx="6" fill="url(#t1)"/>
+<rect x="14" y="28" width="72" height="14" rx="6" fill="#2a3a4a"/>
+<rect x="44" y="38" width="12" height="8" rx="1.5" fill="#c9a24a"/>
+<rect x="22" y="22" width="40" height="10" fill="#d9d4c7" transform="rotate(-6 42 27)"/>
+<path d="M26 26 h28" stroke="#9a948a" stroke-width=".8" transform="rotate(-6 42 27)"/>
+<rect x="18" y="50" width="4" height="34" fill="#fff" opacity=".12"/>
+<text x="64" y="80" font-family="Oswald" font-size="5" fill="#8a9aaa">A&amp;K</text>
+</svg>`,
+  rapor: `<svg viewBox="0 0 100 100">
+<ellipse cx="50" cy="94" rx="34" ry="3" fill="#000" opacity=".3"/>
+<g transform="rotate(-3 50 50)">
+<rect x="16" y="8" width="68" height="84" fill="#fbf9f3"/>
+<rect x="16" y="8" width="68" height="10" fill="#4a5a3a"/>
+<text x="20" y="15" font-family="Oswald" font-size="4.6" fill="#fff" letter-spacing=".6">BETON NUMUNE TESTİ</text>
+<g font-family="'Courier Prime',monospace" font-size="3.4" fill="#333">
+<text x="20" y="26">Proje: Ataşehir Konutları</text>
+<text x="20" y="32">Blok: C · Kat: 1-6</text>
+<text x="20" y="42">Projede:</text><text x="58" y="42" font-weight="700">C35</text>
+<text x="20" y="49">Numune:</text><text x="58" y="49" font-weight="700" fill="#a32a20">C20</text>
+</g>
+<rect x="20" y="54" width="60" height="12" fill="#f6d9d4"/>
+<rect x="22" y="57" width="34" height="2.4" fill="#c0392b"/>
+<rect x="22" y="61" width="24" height="2.4" fill="#c0392b" opacity=".6"/>
+<ellipse cx="66" cy="45.6" rx="9" ry="4.4" fill="none" stroke="#c0392b" stroke-width="1.2"/>
+<text x="22" y="78" font-family="'Segoe Script','Bradley Hand','Comic Sans MS',cursive" font-size="5" fill="#1d2a5a">Pazartesi belediyeye!</text>
+<text x="66" y="86" font-family="'Segoe Script','Bradley Hand','Comic Sans MS',cursive" font-size="5" fill="#1d2a5a">— G.</text>
+</g>
+</svg>`,
+  atki: `<svg viewBox="0 0 100 100">
+<rect x="0" y="40" width="100" height="5" rx="2.5" fill="#e9ecef"/>
+<rect x="0" y="62" width="100" height="4" rx="2" fill="#d9dde2"/>
+<rect x="18" y="36" width="5" height="54" fill="#e9ecef"/><rect x="76" y="36" width="5" height="54" fill="#e9ecef"/>
+<path d="M36 44 Q30 58 40 70 Q46 80 38 94 L50 94 Q58 80 52 68 Q46 56 50 44Z" fill="#b8302a"/>
+<path d="M48 42 Q60 40 66 46 Q60 50 50 48Z" fill="#9a241f"/>
+<path d="M38 88 l-2 6 M42 89 l0 6 M46 89 l2 5" stroke="#b8302a" stroke-width="1.4"/>
+<path d="M40 52 Q44 62 42 72" stroke="#fff" stroke-opacity=".2" stroke-width="2" fill="none"/>
+<path d="M0 41 h100" stroke="#fff" stroke-opacity=".5" stroke-width=".8"/>
+</svg>`,
+  korkuluk: `<svg viewBox="0 0 100 100">
+<rect x="0" y="0" width="100" height="100" fill="#2a3a4a"/>
+<rect x="0" y="34" width="100" height="14" rx="3" fill="#e9ecef"/>
+<rect x="0" y="34" width="100" height="3" fill="#fff"/>
+<path d="M30 38 L44 37 L52 42 L64 39 L70 44 L58 46 L46 45 L34 44Z" fill="#7a6a5a"/>
+<path d="M32 40 L66 41 M36 43 L62 43" stroke="#4a3a2a" stroke-width=".8"/>
+<rect x="44" y="48" width="8" height="52" fill="#d9dde2"/>
+<circle cx="48" cy="40" r="20" fill="none" stroke="#f2c14a" stroke-width="1.6" stroke-dasharray="3 2"/>
+</svg>`,
+  kamera: `<svg viewBox="0 0 100 100">
+<rect x="70" y="10" width="10" height="20" fill="#5a636e"/>
+<path d="M16 34 L72 26 L80 46 L22 56Z" fill="#e9ecef"/>
+<path d="M16 34 L22 56 L14 58 L8 38Z" fill="#c9ced4"/>
+<ellipse cx="13" cy="47" rx="6" ry="9" fill="#1a1d22"/>
+<ellipse cx="13" cy="47" rx="3.6" ry="5.4" fill="#2a3a5a"/>
+<ellipse cx="12" cy="45" rx="1.6" ry="2" fill="#fff" opacity=".5"/>
+<path d="M8 40 q6 4 3 10 q-2 4 3 8" stroke="#c8bba8" stroke-width="2.2" fill="none" opacity=".75"/>
+<circle cx="66" cy="34" r="1.8" fill="#e0483e"/>
+<rect x="30" y="58" width="40" height="22" rx="2" fill="#0c1016"/>
+<text x="50" y="72" font-family="'Courier Prime',monospace" font-size="6" fill="#5aff9a" text-anchor="middle">KAM 2</text>
+</svg>`,
+  elizi: `<svg viewBox="0 0 100 100">
+<defs><radialGradient id="t1"><stop offset="0" stop-color="#b48cff" stop-opacity=".5"/><stop offset="1" stop-color="#b48cff" stop-opacity="0"/></radialGradient></defs>
+<rect width="100" height="100" fill="#141820"/>
+<circle cx="50" cy="50" r="46" fill="url(#t1)"/>
+<path d="M14 30 L80 22 L86 70 L20 78Z" fill="#c9ced4" opacity=".25"/>
+<g fill="none" stroke="#d9b8ff" stroke-width="1.4" opacity=".9">
+<path d="M38 74 Q30 60 32 46 L34 30 M42 72 L42 26 M50 70 L52 24 M58 70 L62 30 M64 66 Q70 56 76 52"/>
+<path d="M36 74 Q50 82 62 70"/>
+</g>
+<g stroke="#d9b8ff" stroke-width=".6" opacity=".6">
+<path d="M34 50 h6 M34 56 h6 M44 44 h6 M44 50 h6 M54 46 h6 M54 52 h6"/>
+</g>
+</svg>`,
+  kayit: `<svg viewBox="0 0 100 100">
+<rect x="8" y="12" width="84" height="64" rx="4" fill="#15181e"/>
+<rect x="12" y="16" width="76" height="56" fill="#0b1a14"/>
+<g fill="#16301f" stroke="#2a5a3a" stroke-width=".6">
+<rect x="14" y="18" width="23" height="16"/><rect x="39" y="18" width="23" height="16"/><rect x="64" y="18" width="22" height="16"/>
+<rect x="14" y="36" width="23" height="16"/><rect x="39" y="36" width="23" height="16"/><rect x="64" y="36" width="22" height="16"/>
+</g>
+<rect x="64" y="36" width="22" height="16" fill="#000"/>
+<text x="75" y="46" font-family="'Courier Prime',monospace" font-size="4" fill="#e0483e" text-anchor="middle">YOK</text>
+<path d="M14 62 H86" stroke="#2a5a3a" stroke-width="2"/><rect x="40" y="59" width="4" height="6" fill="#5aff9a"/>
+<text x="16" y="70" font-family="'Courier Prime',monospace" font-size="4" fill="#5aff9a">KAM 2 · 23:46 – 00:06</text>
+<rect x="40" y="76" width="20" height="8" fill="#2a2e34"/><rect x="30" y="84" width="40" height="4" rx="2" fill="#2a2e34"/>
+<circle cx="84" cy="20" r="1.6" fill="#e0483e"/>
+</svg>`,
+  adli: `<svg viewBox="0 0 100 100">
+<ellipse cx="50" cy="94" rx="34" ry="3" fill="#000" opacity=".3"/>
+<rect x="18" y="10" width="56" height="82" rx="3" fill="#7a5a3a"/>
+<rect x="22" y="16" width="48" height="72" fill="#fbf9f3"/>
+<rect x="34" y="6" width="24" height="10" rx="2" fill="#a9b0b8"/>
+<rect x="22" y="16" width="48" height="8" fill="#2c4a6e"/>
+<text x="46" y="21.6" font-family="Oswald" font-size="4.2" fill="#fff" text-anchor="middle" letter-spacing=".5">ADLİ TIP RAPORU</text>
+<g fill="none" stroke="#6a7a8a" stroke-width="1"><path d="M30 34 Q28 50 32 66"/><path d="M62 34 Q64 50 60 66"/></g>
+<g fill="#7a4a8a" opacity=".55"><ellipse cx="30" cy="44" rx="3" ry="2"/><ellipse cx="31" cy="49" rx="2.6" ry="1.8"/><ellipse cx="62" cy="45" rx="3" ry="2"/><ellipse cx="61" cy="50" rx="2.6" ry="1.8"/></g>
+<g font-family="'Courier Prime',monospace" font-size="3.4" fill="#333">
+<text x="25" y="74">Sebep: boğulma</text>
+<text x="25" y="80" fill="#c0392b">Kollarda tutulma izi</text>
+</g>
+</svg>`,
+  kantin: `<svg viewBox="0 0 100 100">
+<ellipse cx="52" cy="92" rx="22" ry="3" fill="#000" opacity=".3"/>
+<g transform="rotate(5 50 50)">
+<path d="M32 10 L68 10 L68 84 L64 88 L60 84 L56 88 L52 84 L48 88 L44 84 L40 88 L36 84 L32 88Z" fill="#f7f4ec"/>
+<g font-family="'Courier Prime',monospace" fill="#2a2a2a">
+<text x="50" y="20" font-size="5" text-anchor="middle" font-weight="700">VAPUR KANTİNİ</text>
+<text x="50" y="26" font-size="3.2" text-anchor="middle">İç salon</text>
+<text x="35" y="38" font-size="3.6">23:58</text>
+<path d="M35 42 H65" stroke="#555" stroke-width=".5" stroke-dasharray="1 1"/>
+<text x="35" y="50" font-size="3.8">1 ÇAY</text><text x="65" y="50" font-size="3.8" text-anchor="end">20,00</text>
+<text x="35" y="62" font-size="4.4" font-weight="700">TOPLAM</text><text x="65" y="62" font-size="4.4" text-anchor="end" font-weight="700">20,00</text>
+</g>
+<ellipse cx="44" cy="38" rx="9" ry="4" fill="none" stroke="#c0392b" stroke-width="1"/>
+</g>
+</svg>`,
+  arama: `<svg viewBox="0 0 100 100">
+<g transform="rotate(-5 50 50)">
+<rect x="27" y="6" width="46" height="88" rx="8" fill="#0b0c10"/>
+<rect x="30" y="10" width="40" height="80" rx="5" fill="#eef1f5"/>
+<text x="33" y="20" font-family="Source Sans 3,sans-serif" font-size="5" font-weight="700" fill="#1d1d1d">Son aramalar</text>
+<g font-family="Source Sans 3,sans-serif" font-size="3.6">
+<rect x="31" y="26" width="38" height="11" fill="#fde8e6"/>
+<text x="34" y="31" font-weight="700" fill="#1d1d1d">Emre Bey</text><text x="34" y="35" fill="#777">Gelen · 2 dk</text><text x="67" y="31" fill="#c0392b" text-anchor="end">23:30</text>
+<text x="34" y="44" fill="#1d1d1d">Deniz Hanım</text><text x="34" y="48" fill="#777">Giden · 1 dk</text><text x="67" y="44" fill="#999" text-anchor="end">21:12</text>
+<text x="34" y="57" fill="#1d1d1d">Annem</text><text x="34" y="61" fill="#777">Gelen · 6 dk</text><text x="67" y="57" fill="#999" text-anchor="end">19:40</text>
+</g>
+<path d="M31 39 H69 M31 52 H69" stroke="#d6dbe1" stroke-width=".6"/>
+</g>
+</svg>`,
+  semsiye: `<svg viewBox="0 0 100 100">
+<ellipse cx="54" cy="92" rx="30" ry="3" fill="#000" opacity=".3"/>
+<path d="M50 18 L50 80 Q50 90 42 90 Q36 90 36 84" stroke="#3a2a1a" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+<path d="M50 18 L20 70 Q34 64 42 72 Q48 62 58 70 Q66 62 80 68Z" fill="#20242c"/>
+<path d="M50 18 L42 72 M50 18 L58 70" stroke="#3a3f48" stroke-width="1"/>
+<path d="M28 58 L34 52" stroke="#9aa2aa" stroke-width="1.4"/>
+<rect x="34" y="40" width="30" height="7" rx="1" fill="#c9a24a" transform="rotate(-6 49 43)"/>
+<text x="49" y="45.6" font-family="Oswald" font-size="3.6" fill="#20242c" text-anchor="middle" transform="rotate(-6 49 43)">ARAL &amp; KAYA</text>
+<path d="M50 18 L46 12 L54 12Z" fill="#9aa2aa"/>
+</svg>`,
+  turnike: `<svg viewBox="0 0 100 100">
+<rect x="12" y="20" width="76" height="50" rx="5" fill="#d6333a"/>
+<rect x="12" y="20" width="76" height="50" rx="5" fill="url(#t1)"/>
+<defs><linearGradient id="t1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".25"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient></defs>
+<text x="20" y="34" font-family="Oswald" font-size="8" fill="#fff" font-weight="700">İSTANBULKART</text>
+<rect x="20" y="42" width="14" height="10" rx="1.5" fill="#e2c26a"/>
+<g transform="rotate(4 60 70)">
+<rect x="42" y="50" width="48" height="40" fill="#fbf9f3"/>
+<g font-family="'Courier Prime',monospace" font-size="3.6" fill="#333">
+<text x="45" y="58" font-weight="700">KART: E. KAYA</text>
+<text x="45" y="66">23:41 Karaköy</text><text x="88" y="66" text-anchor="end">GİRİŞ</text>
+<text x="45" y="74" fill="#c0392b" font-weight="700">00:09 Kadıköy</text><text x="88" y="74" text-anchor="end" fill="#c0392b">ÇIKIŞ</text>
+</g>
+</g>
+</svg>`,
 };

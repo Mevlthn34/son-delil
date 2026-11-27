@@ -1,5 +1,12 @@
 # Değişiklik Günlüğü
 
+## 0.5.0
+- Vaka 3: Son Vapur. Vapur sahnesi, üç yeni karakter, on iki delil.
+- Yeni mekanik: kamera kayıtlarını vapurun rotasına göre sıralama.
+- Suçlamada yeni adım: KAMERA.
+- Kurban bilgileri ve vaka tanıtımları veri dosyalarına taşındı.
+- Zaman çizelgesi gece yarısını geçen olayları doğru sıralıyor.
+
 ## 0.4.0
 - Kod dosyalara ayrıldı, Prettier ile biçimlendirildi.
 - Kullanılmayan kodlar ve stiller temizlendi.

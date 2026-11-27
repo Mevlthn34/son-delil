@@ -1,6 +1,6 @@
 // Oyunun başlangıcı.
 
-const CASE_RUNNERS = { 1: r => case1(r), 2: r => case2(r) };
+const CASE_RUNNERS = { 1: r => case1(r), 2: r => case2(r), 3: r => case3(r) };
 async function playCase(id) {
   let cid = typeof id === 'string' ? +id.slice(1) : id,
     resume = typeof id === 'string';

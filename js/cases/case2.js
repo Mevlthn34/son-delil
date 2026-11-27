@@ -79,26 +79,7 @@ const CASE2_ACCUSATION = {
   ],
 };
 async function case2(resume) {
-  state.cid = 2;
-  state.ev = [];
-  state.hearts = maxHearts();
-  state.inCase = true;
-  state.tl = [];
-  state.notes = {};
-  state.met = [];
-  state.bonus = false;
-  let p = 0;
-  const ck = resume ? loadCheckpoint() : null;
-  if (ck && ck.cid === 2) {
-    p = ck.p;
-    state.ev = ck.ev || [];
-    state.tl = ck.tl || [];
-    state.notes = ck.notes || {};
-    state.met = ck.met || [];
-    state.hearts = Math.min(maxHearts(), ck.hearts || maxHearts());
-    state.bonus = !!ck.bonus;
-  } else clearCheckpoint();
-  hud();
+  const p = beginCase(2, resume);
   const phases = [
     async () => {
       await scene('office', { drone: 1 });
