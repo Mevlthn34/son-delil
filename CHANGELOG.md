@@ -1,0 +1,21 @@
+# Değişiklik Günlüğü
+
+## 0.4.0
+- Kod dosyalara ayrıldı, Prettier ile biçimlendirildi.
+- Kullanılmayan kodlar ve stiller temizlendi.
+- Tek dosya sürümü için `build.mjs` eklendi.
+
+## 0.3.0
+- Vaka 2: Kadıköy'de Mat. Kilitli oda gizemi, çekmece şifresi, yeni suçlama adımı.
+- Vakalar sırayla açılıyor.
+
+## 0.2.0
+- Vaka ortasında otomatik kayıt ve "Devam et".
+- Ara verme tuşu.
+- Enerji artık sadece yeni vakaya başlarken harcanıyor.
+- Diyaloglar kısaltıldı.
+
+## 0.1.0
+- Vaka 1: Galata'da Ölüm.
+- Olay yeri inceleme, sorgu, mimik okuma, suçlama.
+- Mağaza, gardırop, kalıcı yetenekler, rütbe sistemi.

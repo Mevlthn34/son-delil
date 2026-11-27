@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"
+    />
+    <title>Son Delil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Source+Sans+3:wght@500;600;700;800&family=Courier+Prime:wght@700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="stage">
+      <div class="layer" id="bg"></div>
+      <canvas class="layer" id="rain"></canvas>
+      <div class="layer" id="siren"></div>
+      <div class="layer" id="vig"></div>
+      <div class="por l" id="pl"></div>
+      <div id="fg"></div>
+      <div class="por r" id="pr"></div>
+      <div id="inv"></div>
+      <div id="ibar"></div>
+      <div id="cen"></div>
+      <div id="dlg">
+        <div id="who"></div>
+        <div id="meav"></div>
+        <div id="txt"></div>
+        <div id="more">▼</div>
+      </div>
+      <div id="idc"></div>
+      <div id="clue"></div>
+      <div id="int"></div>
+      <div id="tray"></div>
+      <div id="end"></div>
+      <div id="menu"></div>
+      <button id="exitBtn" aria-label="Vakadan çık">
+        <svg viewBox="0 0 24 24" width="100%" height="100%">
+          <path d="M8 5h3v14H8zM13 5h3v14h-3z" fill="currentColor" />
+        </svg>
+      </button>
+      <button id="fileBtn">
+        <svg class="ic" viewBox="0 0 24 24">
+          <path
+            d="M2.5 6.2c0-.7.5-1.2 1.2-1.2h5.2l2.1 2.1h9.3c.7 0 1.2.5 1.2 1.2v10.5c0 .7-.5 1.2-1.2 1.2H3.7c-.7 0-1.2-.5-1.2-1.2z"
+            fill="currentColor"
+          /></svg
+        >DOSYA
+      </button>
+      <div id="file"></div>
+      <div id="ptoast"></div>
+      <div id="pad"></div>
+      <div id="modal"></div>
+      <div id="shop"></div>
+      <div id="hud"></div>
+      <button id="skip">Hızlı ▸▸</button>
+      <div class="layer" id="flash"></div>
+      <div class="layer" id="fade"></div>
+    </div>
+    <script src="js/core/util.js"></script>
+    <script src="js/data/characters.js"></script>
+    <script src="js/data/cases.js"></script>
+    <script src="js/art/person.js"></script>
+    <script src="js/art/scenes.js"></script>
+    <script src="js/art/interrogation-room.js"></script>
+    <script src="js/core/audio.js"></script>
+    <script src="js/core/rain.js"></script>
+    <script src="js/core/story.js"></script>
+    <script src="js/art/evidence-art.js"></script>
+    <script src="js/data/evidence.js"></script>
+    <script src="js/ui/case-file.js"></script>
+    <script src="js/art/icons.js"></script>
+    <script src="js/systems/wardrobe.js"></script>
+    <script src="js/systems/economy.js"></script>
+    <script src="js/ui/shop.js"></script>
+    <script src="js/systems/hearts.js"></script>
+    <script src="js/ui/id-card.js"></script>
+    <script src="js/systems/investigation.js"></script>
+    <script src="js/systems/interrogation.js"></script>
+    <script src="js/systems/accusation.js"></script>
+    <script src="js/core/save.js"></script>
+    <script src="js/ui/menu.js"></script>
+    <script src="js/ui/case-end.js"></script>
+    <script src="js/systems/case-runner.js"></script>
+    <script src="js/cases/case1.js"></script>
+    <script src="js/cases/case2.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
